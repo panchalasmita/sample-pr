@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation bar</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: rgb(217, 171, 228);
+        }
+
+        .navbar {
+            background-color: brown;
+            display: flex;
+            justify-content: space-between;
+            height: 70px;
+            align-items: center;
+            padding: 20px;
+            margin-top: 20px;
+            margin-left: 20px;
+            margin-right: 20px;
+
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar ul li {
+            margin-right: 30px;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+            padding: 30px;
+        }
+
+        .navbar a:hover {
+            color: black;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: white;
+            margin-right: 50px;
+            padding-left: 50px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: blue;
+            border-radius: 5px;
+            color: white;
+            margin-top: 100px;
+            margin: 50px auto;
+            text-align: center;
+            font-size: 40px;
+            text-decoration: none;
+            list-style: none;
+            justify-content: space-between;
+            height: 200px;
+            line-height: 70px;
+            align-items: center;
+
+        }
+
+        .container1{
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgb(87, 56, 167);
+            border-radius: 5px;
+            color: white;
+            margin-top: 17px;
+            margin: 50px auto;
+            text-align: center;
+            font-size: 50px;
+            text-decoration: none;
+            list-style: none;
+            justify-content: space-between;
+            height: 150px;
+            line-height: 70px;
+            align-items: center;
+        }
+
+        .register {
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgb(3, 36, 70);
+            border-radius: 5px;
+            color: white;
+            margin-top: 17px;
+            margin: 50px auto;
+            text-align: center;
+            height: 500px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            VIEW
+        </div>
+        <ul>
+
+            <li><a href="#">home</a></li>
+            <li><a href="#">about</a></li>
+            <li><a href="#">services</a></li>
+            <li><a href="#">contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <li>
+            welcome to our website!
+        </li>
+        <li>
+            we are glad to have you here.
+        </li>
+    </div>
+
+    <div class="container1">
+        you can explore our services and learn more about us.
+    </div>
+
+    <div class="register">
+        <h2>Register for our classes</h2>
+        <form>
+            <input type="text" placeholder="Enter your name" required><br><br>
+            <input type="email" placeholder="Enter your email" required><br><br>
+            <button type="submit" class="btn-register">Subscribe</button>
+        </form>
+    </div>
+
+
+
+
+
+</body>
+
+</html>
